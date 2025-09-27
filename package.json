@@ -1,0 +1,21 @@
+{
+  "name": "sq-three-farm",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build-cn": "vite build",
+    "build-en": "vite build --base=/sq-three-farm",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "howler": "^2.2.4",
+    "rollup-plugin-visualizer": "^6.0.3",
+    "three": "0.170.0"
+  }
+}
